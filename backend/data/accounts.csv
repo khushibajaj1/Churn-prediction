@@ -1,0 +1,51 @@
+account_id,name,plan,seats,mrr,days_to_renewal
+A001,Northwind Labs,Business,20,34000,20
+A002,Brightpath Studio,Starter,17,7400,45
+A003,Kiteline Logistics,Starter,25,9000,75
+A004,Orchid Analytics,Starter,45,13000,45
+A005,Maple & Oak Co,Business,38,39500,200
+A006,Bluefin Retail,Business,13,32600,75
+A007,Helio Works,Business,69,47250,35
+A008,Quantum Bakery,Business,67,40050,140
+A009,Redwood Legal Tech,Starter,33,8950,58
+A010,Sparrow Health,Business,67,40050,140
+A011,Lumen Education,Growth,59,23800,95
+A012,Pinecrest Realty,Growth,36,17400,95
+A013,Atlas Freight,Starter,56,12400,28
+A014,Cobalt Creative,Business,12,33000,58
+A015,Driftwood Travel,Business,35,37000,20
+A016,Ember Foods,Business,32,38000,45
+A017,Fathom Media,Growth,31,19750,58
+A018,Granite Builders,Business,59,41800,12
+A019,Harbor Finance,Growth,79,31750,28
+A020,Ivy Interiors,Business,24,33600,28
+A021,Juniper Dental,Growth,33,16950,95
+A022,Keystone HR,Business,45,39000,200
+A023,Lighthouse Pay,Growth,20,17000,45
+A024,Meridian Outdoors,Business,46,39200,95
+A025,Nimbus Cloudware,Growth,78,23700,75
+A026,Oakline Pharmacy,Growth,69,25800,140
+A027,Pivot Fitness,Growth,47,21400,140
+A028,Quill Publishing,Growth,58,20700,35
+A029,Riverbend Farms,Growth,67,22050,75
+A030,Summit Robotics,Growth,22,16400,28
+A031,Tidal Energy,Starter,35,9250,95
+A032,Umbra Games,Business,43,40750,200
+A033,Vertex Auto,Growth,27,18750,140
+A034,Willow Design,Growth,46,18900,95
+A035,Xylo Music,Business,79,45800,95
+A036,Yarrow Wellness,Growth,20,17000,140
+A037,Zephyr Airlines Co,Growth,61,24200,28
+A038,Aster Insurance,Business,59,41800,200
+A039,Birchwood Cafe,Growth,65,25000,12
+A040,Cedar Textiles,Business,24,34800,28
+A041,Dune Solar,Business,10,32000,58
+A042,Elmstreet Pets,Starter,79,19800,280
+A043,Foxglove Beauty,Starter,45,13000,58
+A044,Gable Hardware,Growth,61,27250,95
+A045,Hazel Learning,Starter,68,21000,45
+A046,Indigo Telecom,Growth,48,24000,45
+A047,Jasper Mining,Business,53,40600,58
+A048,Kestrel Security,Growth,53,22600,280
+A049,Larkspur Events,Growth,24,15600,95
+A050,Mosaic Careers,Starter,17,7400,28

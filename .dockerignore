@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+**/.venv
+**/venv
+**/__pycache__
+**/.pytest_cache
+.git
+backend/data/outcomes.json
+backend/data/events.jsonl
+backend/data/uploaded
+docs

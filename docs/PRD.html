@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RetainAI: Product Requirements Document</title>
+<style>
+:root{--bg:#f4f6f8;--surface:#fff;--ink:#16222e;--muted:#566776;--line:#d8dee4;--accent:#0a6b6b;--accent-bg:#e2f0f0;--warn:#8a5200;--warn-bg:#fbf0da;--high:#b3261e;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f161c;--surface:#17212a;--ink:#e8eef3;--muted:#9aabb9;--line:#2a3945;--accent:#5fc4c4;--accent-bg:#16343a;--warn:#f0b85a;--warn-bg:#352a14;--high:#f08a82;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f161c;--surface:#17212a;--ink:#e8eef3;--muted:#9aabb9;--line:#2a3945;--accent:#5fc4c4;--accent-bg:#16343a;--warn:#f0b85a;--warn-bg:#352a14;--high:#f08a82;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--surface);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 16px;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:8px;font-size:14px}
+nav a:hover{background:var(--accent-bg);color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header,main{max-width:900px;margin:0 auto;padding:0 20px}
+header{padding-top:44px}
+h1{font-size:clamp(30px,5.5vw,46px);line-height:1.1;letter-spacing:-.03em;margin:0 0 20px}
+section{padding-top:36px}
+h2{font-size:22px;letter-spacing:-.01em;margin:0 0 4px;background:var(--accent-bg);border-left:5px solid var(--accent);padding:10px 14px;border-radius:0 10px 10px 0}
+h3{font-size:17px;margin:22px 0 6px}
+.hint{font-size:14px;color:var(--muted);margin:6px 0 14px;font-style:italic}
+p{margin:0 0 12px}
+.note{background:var(--accent-bg);border-left:4px solid var(--accent);padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0}
+.warn{background:var(--warn-bg);border-left-color:var(--warn)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{margin-top:0}
+.card p,.card li{font-size:15px;color:var(--muted)}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+.kv{min-width:0}.kv th{width:32%;font-size:15px;color:var(--ink);background:var(--bg)}
+th,td{text-align:left;padding:9px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:600}
+tr:last-child td,tr:last-child th{border-bottom:0}
+.build{color:var(--accent);font-weight:600}.cut{color:var(--muted)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.flow span{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}
+.flow i{color:var(--accent);font-style:normal}
+pre{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow-x:auto;font:13px/1.35 ui-monospace,Menlo,Consolas,monospace;margin:8px 0}
+ul,ol{padding-left:22px;margin:0 0 12px}
+li{margin-bottom:4px}
+footer{max-width:900px;margin:44px auto 0;padding:24px 20px 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav aria-label="Sections">
+<a href="#why">1 Why</a><a href="#measure">2 Success</a><a href="#users">3 Users</a><a href="#solution">4 Solution</a><a href="#flow">5 Product flow</a><a href="#timeline">6 Timelines</a><a href="#deps">7 Dependencies</a><a href="#docs">8 Related docs</a>
+</nav>
+<header>
+<h1>RetainAI: Product Requirements Document [PRD]</h1>
+<div class="tw"><table class="kv"><tbody>
+<tr><th>Title / Initiative</th><td>RetainAI: weekly at-risk account list and complaint-to-revenue insights for small SaaS teams</td></tr>
+<tr><th>Date &amp; Version</th><td>22 Nov 2026 · v1.1 (MVP built on synthetic data)</td></tr>
+<tr><th>Product POC</th><td>Khushi</td></tr>
+<tr><th>Design POC</th><td>Khushi (solo project; Figma wireframes in progress)</td></tr>
+<tr><th>Tech POC</th><td>Khushi</td></tr>
+<tr><th>Marketing POC</th><td>Not applicable (self-initiated portfolio project; no launch planned)</td></tr>
+</tbody></table></div>
+</header>
+<main>
+
+<section id="why">
+<h2>1. Why? (Objective)</h2>
+<p class="hint">The reason this product should exist, for the business and for the people using it.</p>
+<h3>For business</h3>
+<ol><li>Subscription companies lose revenue every time a customer cancels, and keeping a customer is generally cheaper than winning a new one.</li><li>Warning signs sit in separate tools, so teams learn about unhappy customers when the cancellation arrives, which is too late to act.</li><li>Goal: help small SaaS teams catch at-risk accounts early and protect renewal revenue.</li></ol>
+<h3>For users</h3>
+<ol><li><b>CSMs</b> (Customer Success Managers) get one ranked list of who to contact this week, with reasons, instead of checking three tools and guessing.</li><li><b>Product managers</b> see which complaint topics sit behind the most at-risk revenue, so they can fix the right things first.</li></ol>
+</section>
+
+<section id="measure">
+<h2>2. How do we measure success?</h2>
+<p class="hint">OKR = Objective and Key Results: one goal plus measurable results. Targets below are proposed and should be revised after user research.</p>
+<h3>Associated OKR / Goal</h3>
+<p><b>Objective:</b> catch at-risk customers before they cancel.</p>
+<ul><li>Key result 1: contact at least 80% of high-risk accounts within 48 hours.</li><li>Key result 2: CSMs rate the usefulness of the top-20 list at 4 out of 5 or higher.</li><li>Key result 3: cut weekly account-review preparation time by half.</li></ul>
+<h3>Success metrics</h3>
+<div class="tw"><table>
+<thead><tr><th>Type</th><th>Metric</th></tr></thead>
+<tbody>
+<tr><td><b>North Star</b></td><td>Revenue saved from accounts that were flagged and acted on</td></tr>
+<tr><td>Input</td><td>% of high-risk accounts contacted within 48 hours</td></tr>
+<tr><td>Input</td><td>CSM-rated usefulness of the top-20 list</td></tr>
+<tr><td>Input</td><td>Time spent preparing the weekly review, before and after</td></tr>
+</tbody></table></div>
+<h3>Guardrail / do-not-disturb metrics</h3>
+<p class="hint">Guardrails are numbers that must not get worse while you chase the main goal.</p>
+<ul><li>False-alert rate: flagged accounts CSMs mark as not at risk.</li><li>Alert dismissal rate: a sign of alert fatigue.</li><li>Customer-facing contact volume: CSMs should not start over-contacting customers.</li></ul>
+</section>
+
+<section id="users">
+<h2>3. Who are the users?</h2>
+<h3>Persona</h3>
+<div class="grid">
+<div class="card"><h3>Primary: CSM (draft)</h3><p>Works at a 50 to 500 person B2B SaaS company with no dedicated tooling team. Manages 50 to 150 accounts. Checks the helpdesk, product analytics, and billing separately.</p></div>
+<div class="card"><h3>Secondary: Product manager</h3><p>Decides what to fix and build next. Hears complaints in fragments and has no view of their revenue impact.</p></div>
+<div class="card"><h3>Secondary: Support lead</h3><p>Closes tickets with no view of which ones affect retention.</p></div>
+</div>
+<h3>Problems we are solving</h3>
+<div class="tw"><table>
+<thead><tr><th>Need</th><th>Problem</th><th>Job to be done</th></tr></thead>
+<tbody>
+<tr><td>Know who needs attention</td><td>Signals are spread across tools; quiet customers are missed</td><td>“When I start my week, tell me which accounts need me, so I can act before renewal.”</td></tr>
+<tr><td>Trust the prioritisation</td><td>Scores without reasons cannot be challenged or explained</td><td>“Show me why an account is flagged, so I can explain it on the call.”</td></tr>
+<tr><td>Know what to do</td><td>An alert with no next step creates work</td><td>“Suggest the next action, so I do not start from scratch.”</td></tr>
+<tr><td>Fix what costs revenue</td><td>PMs prioritise from opinions and loud feedback</td><td>“Show which complaints put the most revenue at risk, so I fix those first.”</td></tr>
+</tbody></table></div>
+<h3>How do we know these problems exist?</h3>
+<div class="note warn"><b>Research pending.</b> Interviews completed: [number]. Top three patterns with counts: [add]. Direct quotes: [add]. Until these are filled in, the problems above are hypotheses. Desk research on larger customer-success platforms (third-party reviews) points to cost and setup effort as barriers for small teams; this still needs verifying.</div>
+<p class="hint">5 Whys = asking “why?” repeatedly to reach the root cause. Draft below, to be tested in interviews.</p>
+<ol><li>Why do customers cancel without warning? The team did not notice early signs.</li><li>Why not? Signs are spread across three tools.</li><li>Why are they not combined? Doing it by hand is slow, and there is no cheap tool for small teams.</li><li>Why does that matter? CSMs fall back on instinct and contact the loudest customers.</li><li>Root cause (hypothesis): no single, trusted, ranked view of risk.</li></ol>
+</section>
+
+<section id="solution">
+<h2>4. Solution</h2>
+<h3>Brief of the solution</h3>
+<p>RetainAI combines support tickets, product usage, and renewal dates into a 0 to 100 health score. Every point lost is explained. Accounts are ranked by revenue at risk, boosted when renewal is near, each with a suggested action. CSMs log what happened. A second view groups complaints by topic and shows the revenue behind them.</p>
+<div class="tw"><table>
+<thead><tr><th>Signal</th><th>Rule</th><th>Max points</th></tr></thead>
+<tbody>
+<tr><td>Login drop</td><td>Full penalty at a 60% drop vs previous 30 days</td><td>25</td></tr>
+<tr><td>Unresolved tickets</td><td>7 per open or pending ticket</td><td>20</td></tr>
+<tr><td>Feature drop</td><td>5 per key feature no longer used</td><td>15</td></tr>
+<tr><td>Negative tone</td><td>Share of recent tickets that are negative × 15</td><td>15</td></tr>
+<tr><td>Inactivity</td><td>10 if no login for over 14 days, 5 if over 7</td><td>10</td></tr>
+<tr><td>Billing issue</td><td>Any unresolved billing ticket</td><td>5</td></tr>
+</tbody></table></div>
+<p>High risk is below 40, Medium 40 to 69, Low 70 and above. Priority = revenue at risk × renewal multiplier (1.5 within 30 days, 1.2 within 60, 1.0 within 90, else 0.8).</p>
+<h3>Other alternatives considered, with prioritisation metrics</h3>
+<p class="hint">RICE = Reach × Impact × Confidence ÷ Effort. Scores are the author’s estimates, to be revised after research.</p>
+<div class="tw"><table>
+<thead><tr><th>Option</th><th>R</th><th>I</th><th>C</th><th>E</th><th>Score</th><th>Decision</th></tr></thead>
+<tbody>
+<tr><td>Ranked weekly list</td><td>10</td><td>3</td><td>0.9</td><td>2</td><td>13.5</td><td class="build">Build</td></tr>
+<tr><td>Explainable health score</td><td>10</td><td>3</td><td>0.9</td><td>3</td><td>9.0</td><td class="build">Build</td></tr>
+<tr><td>Recommended action playbook</td><td>8</td><td>2</td><td>0.7</td><td>2</td><td>5.6</td><td class="build">Build</td></tr>
+<tr><td>Outcome logging</td><td>7</td><td>2</td><td>0.8</td><td>2</td><td>5.6</td><td class="build">Build</td></tr>
+<tr><td>Ticket sentiment and topic</td><td>8</td><td>2</td><td>0.8</td><td>3</td><td>4.3</td><td class="build">Build</td></tr>
+<tr><td>Live integrations</td><td>10</td><td>3</td><td>0.5</td><td>8</td><td>1.9</td><td class="cut">Cut for MVP</td></tr>
+<tr><td>Machine-learning churn model</td><td>10</td><td>3</td><td>0.3</td><td>8</td><td>1.1</td><td class="cut">Cut for MVP</td></tr>
+<tr><td>Automated customer emails</td><td>5</td><td>2</td><td>0.3</td><td>5</td><td>0.6</td><td class="cut">Cut for MVP</td></tr>
+</tbody></table></div>
+<p><b>Why rules, not machine learning:</b> there is no real outcome data to learn from, and a CSM can inspect and trust visible rules. The outcome log creates the data needed to move to a model later.</p>
+</section>
+
+<section id="flow">
+<h2>5. Product flow (details of the product)</h2>
+<h3>Customer journey</h3>
+<div class="tw"><table>
+<thead><tr><th>Stage</th><th>Today</th><th>Pain</th><th>With RetainAI</th></tr></thead>
+<tbody>
+<tr><td>Plan the week</td><td>Check helpdesk, analytics, billing</td><td>Slow; incomplete</td><td>Open one ranked list</td></tr>
+<tr><td>Investigate</td><td>Read tickets, scan usage charts</td><td>No clear reason for concern</td><td>See top reasons and point breakdown</td></tr>
+<tr><td>Decide</td><td>Go on instinct</td><td>Loud customers win</td><td>Read the suggested action and urgency</td></tr>
+<tr><td>Act</td><td>Email or call</td><td>No context</td><td>Contact with ticket and usage evidence in hand</td></tr>
+<tr><td>Review</td><td>Memory or spreadsheet</td><td>Nothing learned</td><td>Log contacted, saved, or lost</td></tr>
+</tbody></table></div>
+<h3>Wireframes and flow diagram</h3>
+<div class="flow"><span>Open weekly list</span><i>→</i><span>Open top account</span><i>→</i><span>Read reasons</span><i>→</i><span>Take suggested action</span><i>→</i><span>Log outcome</span><i>→</i><span>Feeds scoring</span></div>
+<p class="hint">Low-fidelity layouts. Figma versions and a clickable prototype are still to be added.</p>
+<div class="grid">
+<pre>SCREEN 1: WEEKLY LIST
++---------------------------+
+| Summary: accounts, high   |
+| risk, revenue at risk     |
++---------------------------+
+| [All][High][Med][Low]     |
+| 1 Account A   18   Rs 3.6L|
+|   top reason              |
+| 2 Account B   23   Rs 3.5L|
++---------------------------+</pre>
+<pre>SCREEN 2: ACCOUNT DETAIL
++---------------------------+
+| Account A          18     |
+| [meter with pin]  High    |
+| Action + urgency          |
+| Why this score:           |
+|  logins down 77%    -25   |
+|  3 open tickets     -20   |
+| Usage / tickets           |
+| [note] [Contacted][Saved] |
++---------------------------+</pre>
+<pre>SCREEN 3: INSIGHTS (PM)
++---------------------------+
+| Complaints behind revenue |
+| Topic     Accts  Revenue  |
+| Bug         15   ######   |
+| Perf        10   ####     |
+| Billing      9   ###      |
++---------------------------+</pre>
+</div>
+<h3>User stories</h3>
+<ol>
+<li>As a CSM, I want a ranked list of accounts needing attention, so I know who to contact first.</li>
+<li>As a CSM, I want to see why an account is flagged, so I can trust the score and explain it.</li>
+<li>As a CSM, I want a recommended action and deadline, so I do not decide from scratch.</li>
+<li>As a CSM, I want to log the outcome of my contact, so my team learns what works.</li>
+<li>As a CSM, I want to filter by risk level, so I can focus.</li>
+<li>As a CSM, I want to read each ticket with its tone, topic, and status, so I know what the customer said.</li>
+<li>As a CSM, I want to see login and feature-usage changes, so I can spot quietly fading accounts.</li>
+<li>As a PM, I want complaint topics ranked by revenue at risk, so I can prioritise fixes.</li>
+</ol>
+<h3>User acceptance criteria</h3>
+<p class="hint">Acceptance criteria are the checks that decide whether a story is done.</p>
+<div class="tw"><table>
+<thead><tr><th>Story</th><th>Done when</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>List is sorted by priority score; each row shows name, health, revenue at risk, top reason</td></tr>
+<tr><td>2</td><td>Detail lists every deduction; points lost add up to 100 minus the score</td></tr>
+<tr><td>3</td><td>Each Medium or High account shows one action and urgency; Low shows “no action needed”</td></tr>
+<tr><td>4</td><td>Contacted, saved, lost, and an optional note can be saved; list and summary update</td></tr>
+<tr><td>5</td><td>Filter keeps ranking order and updates the count</td></tr>
+<tr><td>6</td><td>Tickets appear newest first with tone, topic, and status</td></tr>
+<tr><td>7</td><td>Shows 30-day logins with % change, key features used vs before, days since last login</td></tr>
+<tr><td>8</td><td>Topics ranked by revenue affected, with accounts and negative-ticket counts</td></tr>
+</tbody></table></div>
+<h3>Edge cases</h3>
+<div class="tw"><table>
+<thead><tr><th>Case</th><th>Behaviour</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Account has no tickets</td><td>Scored on usage only</td><td>Handled</td></tr>
+<tr><td>Zero logins in the earlier period</td><td>No login-drop penalty (avoids dividing by zero)</td><td>Handled</td></tr>
+<tr><td>Score would fall outside 0 to 100</td><td>Clamped to the range</td><td>Handled, tested</td></tr>
+<tr><td>Unknown account or invalid outcome status</td><td>Request rejected with an error</td><td>Handled</td></tr>
+<tr><td>Several outcomes logged for one account</td><td>Latest shown; full history kept</td><td>Handled</td></tr>
+<tr><td>Renewal date already passed</td><td>Treated as most urgent</td><td>Handled</td></tr>
+<tr><td>Malformed or missing CSV columns</td><td>Import is rejected with a plain-English error naming the file, row, or column; nothing changes</td><td>Handled, tested</td></tr>
+<tr><td>New customers with under 60 days of history</td><td>Needs a separate rule; no baseline to compare</td><td>Not yet built</td></tr>
+<tr><td>Tickets in other languages</td><td>Tone detection may be unreliable</td><td>Not yet built</td></tr>
+</tbody></table></div>
+<h3>Event tracking sheet</h3>
+<p class="hint">Events are user actions you record to measure success. The prototype writes them to backend/data/events.jsonl and shows counts at /api/events.</p>
+<div class="tw"><table>
+<thead><tr><th>Event</th><th>Trigger</th><th>Question it answers</th></tr></thead>
+<tbody>
+<tr><td>list_viewed</td><td>CSM opens the weekly list</td><td>Is the list used weekly?</td></tr>
+<tr><td>filter_applied</td><td>Risk filter changed</td><td>Which risk levels do CSMs focus on?</td></tr>
+<tr><td>account_opened</td><td>Account detail opened (with rank)</td><td>Do CSMs work from the top?</td></tr>
+<tr><td>outcome_logged</td><td>Contacted, saved, or lost saved</td><td>% contacted within 48 hours; save rate</td></tr>
+<tr><td>alert_marked_wrong</td><td>CSM clicks “This flag looks wrong”</td><td>False-alert rate</td></tr>
+<tr><td>insights_viewed</td><td>Product insights tab opened</td><td>Do PMs use the complaint view?</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="timeline">
+<h2>6. Tentative timelines</h2>
+<div class="tw"><table>
+<thead><tr><th>Task</th><th>Date</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Leadership approval</td><td>Not applicable (solo); scope approved by author</td><td>Done</td></tr>
+<tr><td>Design ready</td><td>[add date] · Figma wireframes and clickable prototype</td><td>In progress</td></tr>
+<tr><td>Prototype testing</td><td>[add date] · 3 to 5 usability sessions</td><td>Not started</td></tr>
+<tr><td>Development starts</td><td>MVP already built on synthetic data; changes follow testing</td><td>Done (v1)</td></tr>
+<tr><td>Beta launch</td><td>[add date] · pilot with one real small team, if one can be found</td><td>Not started</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="deps">
+<h2>7. Dependencies</h2>
+<ol>
+<li><b>Infrastructure requirements:</b> Python 3.10+ and Node 18+ to run locally; a free hosting tier if a live demo is wanted.</li>
+<li><b>Budget approvals:</b> none for the prototype. Optional language-model mode would add per-use API cost.</li>
+<li><b>Partner support (APIs, partnerships):</b> not needed for the MVP. Integrations after MVP depend on helpdesk, analytics, and billing APIs (for example Zendesk, Mixpanel, Stripe). Language-model API is optional.</li>
+<li><b>Internal dependencies:</b> a solo project, so design and tech sit with the author. External dependencies: interview participants, a public churn dataset for the backtest, and a pilot team.</li>
+</ol>
+</section>
+
+<section id="docs">
+<h2>8. Related documents</h2>
+<ol>
+<li><b>Tech planning document:</b> README and architecture in the GitHub repo ([add link]); scoring logic in <code>backend/app/scoring.py</code>.</li>
+<li><b>Design planning document:</b> wireframes and Figma file ([add link]); usability test notes to follow.</li>
+<li><b>Go-to-market planning:</b> not started. To outline: target segment, positioning statement, pricing hypothesis, first-pilot plan.</li>
+</ol>
+</section>
+
+</main>
+<footer>All data in this project is synthetic. The health score is a rules-based heuristic that has not been validated against real churn outcomes.</footer>
+</body>
+</html>

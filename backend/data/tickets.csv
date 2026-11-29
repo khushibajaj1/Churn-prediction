@@ -1,0 +1,156 @@
+ticket_id,account_id,days_ago,subject,body,status
+T1001,A001,3,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1002,A001,28,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1003,A002,18,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1004,A002,24,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1005,A004,8,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1006,A004,24,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1007,A004,18,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1008,A005,26,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1009,A005,22,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1010,A005,14,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1011,A006,24,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",open
+T1012,A006,17,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",pending
+T1013,A006,17,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",open
+T1014,A006,28,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",open
+T1015,A006,27,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",pending
+T1016,A007,8,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",resolved
+T1017,A007,3,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",resolved
+T1018,A008,15,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1019,A008,17,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1020,A008,15,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1021,A008,4,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1022,A009,3,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1023,A009,17,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1024,A009,9,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",open
+T1025,A010,22,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1026,A010,14,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1027,A011,14,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",resolved
+T1028,A011,9,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",resolved
+T1029,A012,16,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1030,A013,2,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1031,A013,19,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1032,A013,24,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1033,A014,20,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1034,A014,3,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1035,A015,15,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1036,A015,25,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",pending
+T1037,A015,1,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",open
+T1038,A015,20,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",pending
+T1039,A015,3,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",resolved
+T1040,A016,5,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",open
+T1041,A016,4,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",pending
+T1042,A016,24,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",open
+T1043,A016,9,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",resolved
+T1044,A018,18,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1045,A018,2,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1046,A018,27,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1047,A019,25,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",pending
+T1048,A019,20,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",resolved
+T1049,A020,13,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1050,A020,28,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1051,A020,2,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1052,A021,4,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",open
+T1053,A021,6,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",pending
+T1054,A021,2,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",pending
+T1055,A021,20,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",resolved
+T1056,A021,12,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",pending
+T1057,A022,22,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1058,A022,11,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1059,A022,20,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1060,A023,10,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1061,A023,7,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",resolved
+T1062,A023,26,Nobody replied to my ticket,I raised this issue two weeks ago and was ignored. If this is not fixed soon we will consider switching to a competitor.,resolved
+T1063,A023,19,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1064,A024,26,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",open
+T1065,A024,5,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",open
+T1066,A024,2,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",open
+T1067,A024,16,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",resolved
+T1068,A024,15,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",resolved
+T1069,A025,15,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",open
+T1070,A025,5,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1071,A025,22,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",pending
+T1072,A025,25,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",pending
+T1073,A026,23,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",open
+T1074,A026,10,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1075,A026,8,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1076,A027,18,Nobody replied to my ticket,I raised this issue two weeks ago and was ignored. If this is not fixed soon we will consider switching to a competitor.,pending
+T1077,A028,16,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",resolved
+T1078,A028,8,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1079,A028,9,Question about invoice copy,Can you send me a copy of last month's invoice for our records?,resolved
+T1080,A029,3,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1081,A029,21,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1082,A030,25,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",open
+T1083,A030,25,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",open
+T1084,A030,8,Nobody replied to my ticket,I raised this issue two weeks ago and was ignored. If this is not fixed soon we will consider switching to a competitor.,open
+T1085,A030,7,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1086,A030,20,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",resolved
+T1087,A031,10,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",open
+T1088,A031,13,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",pending
+T1089,A031,3,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",open
+T1090,A031,4,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",open
+T1091,A032,14,Question about invoice copy,Can you send me a copy of last month's invoice for our records?,resolved
+T1092,A032,21,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",pending
+T1093,A032,23,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",resolved
+T1094,A032,5,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1095,A033,25,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1096,A033,19,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",pending
+T1097,A033,11,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",resolved
+T1098,A033,1,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1099,A034,15,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",pending
+T1100,A034,26,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1101,A034,3,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",open
+T1102,A034,8,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",pending
+T1103,A034,23,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",pending
+T1104,A034,10,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",resolved
+T1105,A035,4,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1106,A035,24,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1107,A035,7,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1108,A036,18,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",open
+T1109,A036,10,Question about invoice copy,Can you send me a copy of last month's invoice for our records?,resolved
+T1110,A036,21,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",open
+T1111,A036,4,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",pending
+T1112,A036,19,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",resolved
+T1113,A036,16,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",pending
+T1114,A037,4,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1115,A037,20,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",pending
+T1116,A037,25,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",open
+T1117,A037,15,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",pending
+T1118,A037,10,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",pending
+T1119,A038,6,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1120,A038,1,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1121,A038,14,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1122,A039,18,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",open
+T1123,A039,8,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1124,A040,15,App is very slow,"Dashboard loading is terrible since last week. Timeouts every few minutes, our team is frustrated and losing time.",pending
+T1125,A040,3,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1126,A041,17,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1127,A041,21,Question about invoice copy,Can you send me a copy of last month's invoice for our records?,resolved
+T1128,A041,9,Cannot log in for my team,"Several users are locked out and stuck. This outage is the worst we have had, we may cancel.",resolved
+T1129,A042,22,Export is broken again,"The export button fails every time and we are still waiting for a fix. This is unacceptable, we need reports for our client today.",pending
+T1130,A042,13,Question about invoice copy,Can you send me a copy of last month's invoice for our records?,resolved
+T1131,A042,15,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",resolved
+T1132,A043,7,Nobody replied to my ticket,I raised this issue two weeks ago and was ignored. If this is not fixed soon we will consider switching to a competitor.,resolved
+T1133,A043,9,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1134,A043,18,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1135,A043,5,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1136,A044,15,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1137,A044,4,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1138,A044,21,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1139,A045,28,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1140,A045,3,Feature request: dark mode,It would be great to have dark mode. Please add it to the roadmap when possible.,resolved
+T1141,A045,9,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1142,A046,18,Nobody replied to my ticket,I raised this issue two weeks ago and was ignored. If this is not fixed soon we will consider switching to a competitor.,resolved
+T1143,A046,25,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1144,A047,24,Question about invoice copy,Can you send me a copy of last month's invoice for our records?,resolved
+T1145,A048,24,Nobody replied to my ticket,I raised this issue two weeks ago and was ignored. If this is not fixed soon we will consider switching to a competitor.,resolved
+T1146,A048,5,How do I add a new user?,Could you help me with the steps to add a new team member and set their role? Looking at the documentation but need a guide.,resolved
+T1147,A049,8,Great support,"Really appreciate the helpful answer, issue resolved. Awesome service.",resolved
+T1148,A049,24,Question about invoice copy,Can you send me a copy of last month's invoice for our records?,resolved
+T1149,A049,3,"Thanks, works great now",Thank you for the quick fix. Everything is working perfectly and the team loves the new update.,resolved
+T1150,A049,14,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
+T1151,A050,20,Integration keeps failing,"The sync error is back. Data is missing and wrong in our reports. Urgent, please escalate.",open
+T1152,A050,20,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",pending
+T1153,A050,16,Nobody replied to my ticket,I raised this issue two weeks ago and was ignored. If this is not fixed soon we will consider switching to a competitor.,open
+T1154,A050,8,Charged twice this month,"We were overcharged on the latest invoice. Please refund the extra payment, this billing problem keeps happening.",resolved
+T1155,A050,15,Need help with setup,We are setting up the workspace for a new project and want to know how to import our data.,resolved
