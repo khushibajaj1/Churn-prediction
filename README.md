@@ -44,9 +44,6 @@ High risk is below 40, Medium 40 to 69, Low 70 and above.
 Revenue at risk = yearly revenue × (100 − health) / 100.
 Priority = revenue at risk × renewal multiplier (1.5 within 30 days, 1.2 within 60, 1.0 within 90, else 0.8).
 
-## Run it
-
-You need **Python 3.10+** and **Node.js 18+**.
 
 **Terminal 1: backend**
 
@@ -98,13 +95,6 @@ export ANTHROPIC_API_KEY=your-key    # Windows PowerShell: $env:ANTHROPIC_API_KE
 
 If a call fails, the app falls back to the rules. This path has not been tested against the live API.
 
-## Deploy (single service)
-
-The `Dockerfile` builds the React app and serves it from the FastAPI server, so one free service hosts everything.
-
-1. Push the repo to GitHub.
-2. On render.com: New → Web Service → choose the repo → Language: Docker → Instance type: Free → Create.
-3. The live demo runs with `DEMO_MODE=true`, which switches off data import and reset so visitors cannot overwrite each other's data. Logged outcomes are shared between visitors and are cleared whenever the service restarts.
 
 ## Product documents
 
