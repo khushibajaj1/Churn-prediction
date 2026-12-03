@@ -84,18 +84,6 @@ Open the **Data** tab and choose three CSV files with these columns:
 
 The files in `backend/data/` are working examples. Files are checked before anything changes; if one has a problem you get a message naming the file, row, or column. "Use sample data" switches back.
 
-## Optional: language-model ticket analysis
-
-By default tickets are analysed with transparent keyword rules, so no account or key is needed. To use a language model instead:
-
-```bash
-pip install anthropic
-export ANTHROPIC_API_KEY=your-key    # Windows PowerShell: $env:ANTHROPIC_API_KEY="your-key"
-```
-
-If a call fails, the app falls back to the rules. This path has not been tested against the live API.
-
-
 ## Product documents
 
 | Document | Contents |
