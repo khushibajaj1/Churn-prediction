@@ -5,9 +5,9 @@ A calm, minimal tool that tells small SaaS teams **which customers to call this 
 > Self-initiated product management project. Sample data is **synthetic** (50 fake accounts, 155 fake tickets). The health score is **rules-based**, not a trained model, and every point it removes is explained on screen.
 
 ![RetainAI dashboard](docs/screenshot.png)
-<!-- Add a screenshot at docs/screenshot.png after you run the app -->
 
-**Live demo:** [add your link here] (free hosting: the first load after idle can take about a minute to wake up)
+
+**Live demo:** (https://churn-prediction-33ld.onrender.com/) (free hosting: the first load after idle can take about a minute to wake up)
 
 ## The problem
 
